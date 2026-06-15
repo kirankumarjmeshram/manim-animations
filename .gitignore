@@ -3,6 +3,23 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Manim output
+media/
+
+# Manim cache
+.manim/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+.venv/
+
+# VS Code
+.vscode/
+
 # C extensions
 *.so
 
